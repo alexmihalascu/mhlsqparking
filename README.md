@@ -6,17 +6,17 @@
 <h3 align="center">MHLSQParking</h3>
 
 <p align="center">
-    A Java application that facilitates parking management and payment for users.
+    A Java app for issuing parking tickets, taking payments and managing the cars in a parking lot.
     <br/>
     <br/>
 </p>
 
 ![License](https://img.shields.io/github/license/alexmihalascu/mhlsqparking)
 
-## 🛠️ Built With
+## Built With
 Java
 
-## 📸 Project Screenshots
+## Project Screenshots
 
 ![java1](https://user-images.githubusercontent.com/41302353/236610011-d35ae41c-fa62-4a1f-af09-ba2b28b77e67.png)
 ![java2](https://user-images.githubusercontent.com/41302353/236610023-4313309a-8553-43ed-ad0c-d5f042870493.png)
@@ -25,7 +25,7 @@ Java
 ![java5](https://user-images.githubusercontent.com/41302353/236610069-08ae7360-23bd-4ab7-81ad-62fb95cd7eb7.png)
 ![java6](https://user-images.githubusercontent.com/41302353/236610080-976c4d21-e646-4794-a76d-df82285483b0.png)
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository** to your local development environment:
    ```bash
@@ -36,7 +36,7 @@ Java
 
 3. **Compile and run** the `Aplicatie.java` file.
 
-## 🎮 Application Usage
+## Application Usage
 
 - **Open the application** and log in with credentials from the `users.csv` file. To add a new user, add a new line in the format `(username, password)` to `users.csv`.
   
@@ -49,11 +49,11 @@ Java
 
 - In the "Manage Parking" section, view and manage parking tickets and cars in the parking area.
 
-## 🔧 Possible Modifications
+## Possible Modifications
 
 - To change the parking capacity, go to `Aplicatie.java` and modify the line `Parcare parcare = new Parcare(100);` with the desired value.
 - To adjust the parking rate, go to `PlataDialog.java` and modify the line `int totalPlata = durata * 3;` with the desired rate.
 
-## ✍️ Authors
+## License
 
-* **Alex Mihalașcu** - [Alex Mihalașcu](https://github.com/alexmihalascu/)
+[MIT](LICENSE)
